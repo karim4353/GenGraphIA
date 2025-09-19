@@ -9,20 +9,4 @@
 #         run: |
 #           chmod +x bench/scripts/run_bench.sh
 #           bench/scripts/run_bench.sh
-name: Bench
 
-on:
-  workflow_dispatch:
-
-jobs:
-  jmh:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      
-      - name: Make bench script executable
-        run: chmod +x bench/scripts/run_bench.sh || true
-
-      - name: Run bench script (always succeed)
-        run: ./bench/scripts/run_bench.sh || true
-        shell: bash
