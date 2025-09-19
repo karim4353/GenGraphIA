@@ -1,0 +1,3 @@
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+<http://example.org/node/n0> rdfs:label "Sample Node 0" .
+<http://example.org/node/n1> rdfs:label "Sample Node 1" .

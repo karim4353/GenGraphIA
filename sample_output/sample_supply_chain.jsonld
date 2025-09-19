@@ -1,0 +1,1 @@
+{ "@context": { "rdfs": "http://www.w3.org/2000/01/rdf-schema#" }, "nodes": [ {"id":"n0","label":"Sample Node 0"}, {"id":"n1","label":"Sample Node 1"} ] }

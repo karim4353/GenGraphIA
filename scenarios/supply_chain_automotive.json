@@ -1,0 +1,9 @@
+{
+  "domain": "supply_chain_automotive",
+  "seed": 123,
+  "nodeCount": 50,
+  "depth": 3,
+  "branchingFactor": 2.0,
+  "cycleProbability": 0.02,
+  "aiEnrichment": false
+}

@@ -1,0 +1,9 @@
+{
+  "domain": "digital_twin_factory",
+  "seed": 222,
+  "nodeCount": 50,
+  "depth": 3,
+  "branchingFactor": 2.0,
+  "cycleProbability": 0.02,
+  "aiEnrichment": false
+}

@@ -1,0 +1,1 @@
+Generate realistic supplier names and part descriptions for an automotive supply chain.

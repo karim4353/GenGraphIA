@@ -1,0 +1,8 @@
+/out
+/target
+/node_modules
+/*.zip
+.idea
+.vscode
+.DS_Store
+/*.log

@@ -1,0 +1,18 @@
+README.md - project quickstart, ethics notice and demo steps
+LICENSE - MIT license
+.gitignore - typical ignores
+package_manifest.txt - one-line descriptions of top-level items (this file)
+backend/ - Java backend library, CLI, REST API and exporters
+cli/ - thin CLI wrapper to call backend library (optional)
+ai/ - AI integration clients and template fallback
+jena/ - tiny ontology snippets and Jena helpers
+neo4j/ - Neo4j CSV import templates and docker-compose snippets
+ui/ - React + TypeScript preview UI
+bench/ - JMH microbenchmarks and metrics scripts
+scenarios/ - domain scenario templates
+sample_output/ - small example exports (Turtle, JSON-LD, CSV zip)
+tools/ - helper scripts to run local generation and compare stats
+docker-compose.yml - compose file for backend, optional neo4j and fuseki
+.env.example - environment variable placeholders
+.github/ - CI workflows for build, tests and bench
+docs/ - architecture, usage, AI notes, security & roadmap

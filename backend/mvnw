@@ -1,0 +1,8 @@
+#!/bin/sh
+# Simple shim: prefer ./mvnw if present; otherwise fallback to system mvn
+if command -v mvn >/dev/null 2>&1; then
+  mvn "$@"
+else
+  echo "Maven not found. Please install Maven or use a proper maven wrapper."
+  exit 1
+fi

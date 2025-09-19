@@ -1,0 +1,9 @@
+{
+  "domain": "iot_smart_building",
+  "seed": 321,
+  "nodeCount": 50,
+  "depth": 3,
+  "branchingFactor": 2.0,
+  "cycleProbability": 0.02,
+  "aiEnrichment": false
+}
